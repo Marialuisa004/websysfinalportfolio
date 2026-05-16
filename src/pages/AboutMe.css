@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+/* PAGE */
+.about-page {
+  min-height: 100vh;
+  background: #111;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  height: 80px;
+  background: #232323;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+}
+
+.logo {
+  color: white;
+  font-size: 14px;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+/* ACTIVE BUTTON */
+.nav-links a.active {
+  background: white;
+  color: black;
+}
+
+/* HOVER */
+.nav-links a:hover {
+  background: white;
+  color: black;
+}
+
+/* MENU ICON */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu span {
+  width: 28px;
+  height: 2px;
+  background: white;
+}
+
+/* ABOUT SECTION */
+.about-container {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+  gap: 60px;
+}
+
+/* LEFT SIDE */
+.about-content {
+  flex: 1;
+}
+
+.about-content h1 {
+  font-size: 80px;
+  margin-bottom: 30px;
+}
+
+.about-content p {
+  color: #bdbdbd;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  max-width: 550px;
+}
+
+/* BUTTON */
+.about-content button {
+  margin-top: 20px;
+  padding: 16px 35px;
+  border: none;
+  background: white;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.about-content button:hover {
+  background: #ddd;
+}
+
+/* RIGHT IMAGE */
+.about-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 500px;
+  height: 650px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .about-content h1 {
+    font-size: 55px;
+  }
+
+  .about-image img {
+    height: 500px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}

@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1d1d1d;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.home-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  height: 80px;
+  background: #232323;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+}
+
+.logo {
+  font-size: 14px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  color: #ddd;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.menu span {
+  width: 28px;
+  height: 2px;
+  background: white;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  height: calc(100vh - 80px);
+}
+
+.hero-image {
+  width: 45%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  width: 55%;
+  background: linear-gradient(to right, #1e1e1e, #111);
+  padding: 100px 70px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.line {
+  width: 220px;
+  height: 2px;
+  background: #999;
+  position: absolute;
+  top: 160px;
+  right: 100px;
+}
+
+.hero-content h1 {
+  font-size: 100px;
+  line-height: 0.9;
+  margin-bottom: 40px;
+}
+
+.hero-content p {
+  color: #bbb;
+  max-width: 500px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.explore-btn {
+  background: white;
+  color: black;
+  border: none;
+  padding: 15px 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.video-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.page-number {
+  position: absolute;
+  bottom: 30px;
+  right: 50px;
+  color: #999;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
